@@ -1,20 +1,5 @@
 [
  {
-  "slug": "light",
-  "vid": "1DbHOK_z_eE",
-  "title": "Are Animals Really Drawn to Light? 4 Animals, 4 Different Answers"
- },
- {
-  "slug": "countdown",
-  "vid": "3yedQceGvfc",
-  "title": "We Ranked US Animal Deaths. The Scariest Animals Weren't on Top."
- },
- {
-  "slug": "sleep",
-  "vid": "P9Ada0vJRFI",
-  "title": "Sloths Don't Sleep 20 Hours. So Who Sleeps the Least?"
- },
- {
   "slug": "speed",
   "vid": "9Dss4VMLjRE",
   "title": "Half the \"Fastest Animal\" Speeds Were Never Measured"
@@ -28,5 +13,20 @@
   "slug": "migration",
   "vid": "43c2Gkephuo",
   "title": "Caribou Have the Longest Land Migration. They Came in 4th."
+ },
+ {
+  "slug": "sleep",
+  "vid": "pMXfuIFryAw",
+  "title": "Sloths Don't Sleep 20 Hours. So Who Sleeps the Least?"
+ },
+ {
+  "slug": "light",
+  "vid": "O6qGmlqx3W4",
+  "title": "Are Animals Really Drawn to Light? 4 Animals, 4 Different Answers"
+ },
+ {
+  "slug": "countdown",
+  "vid": "KGthVXPvQb4",
+  "title": "We Ranked US Animal Deaths. The Scariest Animals Weren't on Top."
  }
 ]
