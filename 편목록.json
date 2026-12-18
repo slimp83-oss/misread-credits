@@ -10,11 +10,6 @@
   "title": "We Ranked US Animal Deaths. The Scariest Animals Weren't on Top."
  },
  {
-  "slug": "migration",
-  "vid": "T-KzMtBlskQ",
-  "title": "Caribou Have the Longest Land Migration. They Came in 4th."
- },
- {
   "slug": "sleep",
   "vid": "P9Ada0vJRFI",
   "title": "Sloths Don't Sleep 20 Hours. So Who Sleeps the Least?"
@@ -28,5 +23,10 @@
   "slug": "bite",
   "vid": "uxKfCk4JbJM",
   "title": "We Only Ranked Bites Someone Actually Measured"
+ },
+ {
+  "slug": "migration",
+  "vid": "43c2Gkephuo",
+  "title": "Caribou Have the Longest Land Migration. They Came in 4th."
  }
 ]
